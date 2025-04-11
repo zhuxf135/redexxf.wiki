@@ -1,2 +1,2 @@
 ## Scan Summary
-Detailed results available in wiki 1111111
+Detailed results available in wiki 1111111 2222
