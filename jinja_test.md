@@ -14,8 +14,7 @@
     <td>3</td>
   </tr>
 </table>
-## 🔴 High Risk
-
+##  🔴 High Risk
 #### 漏洞风险
 
 
