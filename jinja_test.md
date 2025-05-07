@@ -15,6 +15,7 @@
   </tr>
 </table>
 ## 🔴 High Risk
+
 #### 漏洞风险
 
 
@@ -127,3 +128,4 @@
   Describe: GoogleChrome是美国谷歌（Google）公司的一款Web浏览器。GoogleChrome74.0.3729.131之前版本中的SQLite存在安全漏洞。攻击者可借助特制的HTML页面利用该漏洞损坏堆。<p>
   DefenseSolution: 目前厂商已发布升级补丁以修复漏洞，补丁获取链接：https://chromereleases.googleblog.com/2019/04/stable-channel-update-for-desktop_30.html
   </details>
+
