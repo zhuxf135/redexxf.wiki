@@ -1,6 +1,4 @@
 
-# Image Vulnerabilities
-
 __ImageName:__ nginx  
 __ImageID:__ ttttt  
 __Scan Execution date:__ 2025-05-08 11:57:16  
